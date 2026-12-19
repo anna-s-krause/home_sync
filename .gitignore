@@ -1,0 +1,7 @@
+# local ignores - anna-s-krause
+*.db
+*.sqlite
+build/
+.vscode/
+.env.local
+.cache/
